@@ -1,0 +1,206 @@
+/* 🔷 Main container styling */
+.product-page {
+  padding: 2rem;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.product-page h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 28px;
+  color: #222;
+  font-weight: bold;
+}
+
+/* 🔷 Grid container */
+.product-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 1rem;
+  padding-bottom: 100px;
+  /* ✅ Space for bottom nav */
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+/* 🔷 Individual Product Card */
+.product-item-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+  width: 280px;
+}
+
+.product-item-card:hover {
+  transform: scale(1.03);
+}
+
+.product-item-card img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* 🔷 Product title & price */
+.product-item-card h3 {
+  font-size: 18px;
+  color: #333;
+  margin: 0.5rem 0;
+}
+
+.product-item-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 0.25rem 0;
+}
+
+/* 🔷 Action Buttons */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.delete-btn,
+.update-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.delete-btn {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.update-btn {
+  background-color: #1890ff;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #d9363e;
+}
+
+.update-btn:hover {
+  background-color: #1572c6;
+}
+
+/* 🔷 Edit Modal Styling */
+.modal {
+  background: #fff;
+  padding: 2rem;
+  max-width: 500px;
+  border-radius: 10px;
+  margin: auto;
+ margin-top: 90px;
+  overflow-y: auto;
+  margin-bottom: 80px;
+  max-height: 90vh;
+
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-form input,
+.edit-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.edit-form button {
+  background-color: #1572c6;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-form button:hover {
+  background-color: #0d5fa6;
+}
+
+/* 🔶 Responsive: Tablet View */
+@media (max-width: 768px) {
+
+  .product-page {
+    padding: 1rem;
+  }
+
+  .product-list-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem;
+    padding-bottom: 90px;
+  }
+
+  .product-item-card {
+    width: 45%;
+  }
+
+  .product-item-card img {
+    height: 150px;
+  }
+
+  .card-actions {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+}
+
+/* 🔶 Responsive: Mobile Phones (<= 400px) */
+@media (max-width: 400px) {
+  .product-item-card {
+    width: 100%;
+  }
+
+  .product-item-card img {
+    height: 130px;
+  }
+
+  .product-item-card h3 {
+    font-size: 16px;
+  }
+
+  .product-item-card p {
+    font-size: 13px;
+  }
+
+  .card-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .product-page h2 {
+    font-size: 22px;
+    margin-bottom: 1.5rem;
+  }
+}

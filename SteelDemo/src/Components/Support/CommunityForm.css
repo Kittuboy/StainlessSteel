@@ -1,0 +1,83 @@
+.community-form-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+}
+
+.community-form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #333;
+}
+
+.community-form-container input,
+.community-form-container textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: 0.2s;
+}
+
+.community-form-container input:focus,
+.community-form-container textarea:focus {
+  border-color: #007bff;
+  background-color: #fff;
+  outline: none;
+}
+
+.community-form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.community-form-container button:hover {
+  background-color: #0056b3;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .community-form-container {
+    margin: 30px 20px;
+    padding: 25px;
+  }
+
+  .community-form-container h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .community-form-container {
+    padding: 20px;
+  }
+
+  .community-form-container h2 {
+    font-size: 22px;
+  }
+
+  .community-form-container input,
+  .community-form-container textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .community-form-container button {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,29 @@
+.scroll-end-info {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  padding: 12px 0;
+  background-color: #f4f6f9;
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  display: none; /* Hidden on desktop */
+  z-index: 10;
+  position: relative;
+  padding-bottom: 60px; /* Add bottom padding so it's not under nav */
+}
+/* Show only on mobile/tablet (≤768px) */
+@media (max-width: 768px) {
+  .scroll-end-info {
+    display: block;
+    color: black;
+  }
+}
+
+.scroll-end-info a {
+  color: #2d85f0;
+  text-decoration: none;
+}
+
+.scroll-end-info a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,164 @@
+.status-block {
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.status-block:hover {
+  background: #f9f9f9;
+  transform: translateY(-2px);
+}
+
+/* 👇 Disable Style */
+.status-block.disabled {
+  opacity: 0.6;
+  cursor: not-allowed; /* 🚫 */
+  pointer-events: none; /* prevents click */
+}
+
+.status-block.disabled:hover {
+  background: #eee;
+  cursor: not-allowed;
+}
+
+
+
+
+
+
+
+
+
+.myorders-wrapper {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 16px;
+  margin: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.myorders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.myorders-header h3 {
+  font-size: 18px;
+  color: #222;
+  margin: 0;
+  font-weight: 600;
+}
+
+.orders-link {
+  font-size: 14px;
+  color: #2d85f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.orders-link:hover {
+  text-decoration: underline;
+}
+
+/* Card Layout */
+.status-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-block {
+  flex: 1;
+  max-width: 70px;
+  text-align: center;
+  color: #333;
+  text-decoration: none;    
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  padding: 12px 10px;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.status-block:hover {
+  transform: translateY(-4px);
+  text-decoration: none;       
+}
+
+.status-block span {
+  font-size: 13px;
+  color: #333;
+  display: block;
+  text-decoration: none;      
+}
+
+.status-icon {
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 6px;
+  display: inline-block;
+  background: linear-gradient(to right, #f0f0f0, #eaeaea);
+}
+
+/* Gradient Backgrounds */
+.unpaid {
+  background: linear-gradient(to right, #42a5f5, #478ed1);
+  color: white;
+}
+
+.shipping {
+  background: linear-gradient(to right, #ab47bc, #7b1fa2);
+  color: white;
+}
+
+.completed {
+  background: linear-gradient(to right, #66bb6a, #43a047);
+  color: white;
+}
+
+.closed {
+  background: linear-gradient(to right, #ef5350, #e53935);
+  color: white;
+}
+
+.status-block span {
+  font-size: 13px;
+  color: #333;
+  display: block;
+}
+
+/* MyOrdersStatus.css */
+/* .status-block.disabled {
+  pointer-events: none;     
+  opacity: 0.5;            
+  cursor: not-allowed;
+} */
+
+/* Responsive View */
+@media (max-width: 768px) {
+  .status-card {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .status-block {
+    width: 42%;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .status-block {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,262 @@
+/* === GRID WRAPPER === */
+.product-grid {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  max-width: 1200px;
+  margin-bottom: 70px;
+  box-sizing: border-box;
+}
+
+/* === CARD === */
+.ss-pro-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.ss-pro-card:hover {
+  transform: translateY(-6px);
+}
+
+/* === IMAGE === */
+.ss-pro-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+/* === WISHLIST ICON === */
+.wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  background: rgba(0, 0, 0, 0.1);
+  padding: 6px;
+  border-radius: 50%;
+  z-index: 2;
+  transition: 0.3s;
+}
+
+.wishlist-icon:hover {
+  transform: scale(1.2);
+  color: red;
+}
+
+/* === CARD CONTENT === */
+.ss-pro-overlay {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ss-pro-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.ss-pro-description {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.3;
+  height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ss-pro-price {
+  font-size: 15px;
+  font-weight: bold;
+  color: #00b894;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* === ADD TO CART BUTTON === */
+.add-to-cart-btn {
+  margin-top: 6px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #00bcd4;
+  color: white;
+  font-weight: 500;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #0097a7;
+}
+
+/* =========================
+      RESPONSIVE BREAKPOINTS
+============================*/
+
+/* Tablet: 1024px ↓ */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets & Large Phones: 768px ↓ */
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .ss-pro-img {
+    height: 130px;
+  }
+
+  .ss-pro-title {
+    font-size: 14px;
+  }
+
+  .ss-pro-description {
+    font-size: 12px;
+  }
+
+  .add-to-cart-btn {
+    font-size: 13px;
+    padding: 6px;
+  }
+}
+
+/* Medium Phones: 600px ↓ */
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .ss-pro-img {
+    height: 120px;
+  }
+
+  .ss-pro-title {
+    font-size: 13px;
+  }
+
+  .ss-pro-price {
+    font-size: 13px;
+  }
+
+  .add-to-cart-btn {
+    font-size: 12px;
+  }
+}
+
+/* Small Phones: 500px ↓ */
+@media (max-width: 500px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .ss-pro-img {
+    height: 110px;
+  }
+
+  .ss-pro-description {
+    display: none;
+  }
+
+  .ss-pro-title {
+    font-size: 13px;
+  }
+
+  .add-to-cart-btn {
+    padding: 5px;
+    font-size: 12px;
+  }
+}
+
+/* Tiny Phones: 400px ↓ */
+@media (max-width: 400px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .ss-pro-img {
+    height: 100px;
+  }
+
+  .ss-pro-title {
+    font-size: 12px;
+  }
+
+  .ss-pro-price {
+    font-size: 12px;
+  }
+
+  .add-to-cart-btn {
+    display: none;
+  }
+}
+
+/* Ultra Compact Devices: 320px ↓ */
+@media (max-width: 320px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 8px;
+    gap: 10px;
+  }
+
+  .ss-pro-img {
+    height: 95px;
+  }
+
+  .ss-pro-title {
+    font-size: 11.5px;
+  }
+
+  .wishlist-icon {
+    font-size: 14px;
+    top: 6px;
+    right: 6px;
+  }
+}
+
+/* Super Small: 314px ↓ */
+@media (max-width: 314px) {
+  .ss-pro-img {
+    height: 90px;
+  }
+
+  .ss-pro-title {
+    font-size: 11px;
+  }
+
+  .ss-pro-price {
+    font-size: 11px;
+  }
+
+  .wishlist-icon {
+    display: none;
+  }
+}

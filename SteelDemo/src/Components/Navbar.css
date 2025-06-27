@@ -1,0 +1,202 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 80px;
+  background: #fff;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+  animation: fadeSlideIn 0.6s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  color: #333;
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  animation: popIn 0.4s ease-in-out;
+  position: relative;
+}
+
+.sidebar a span {
+  font-size: 11px;
+  margin-top: 5px;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.sidebar a:hover span,
+.sidebar a.active span {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sidebar a:hover {
+  background: #f0f0f0;
+  color: #007bff;
+  transform: scale(1.08);
+}
+
+.sidebar a.active {
+  background: #007bff;
+  color: white;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    flex-direction: row;
+    height: 60px;
+    width: 100%;
+    bottom: 0;
+    top: auto;
+    left: 0;
+    justify-content: space-evenly;
+    animation: fadeSlideUp 0.6s ease;
+  }
+
+  .sidebar a {
+    flex-direction: column;
+    height: auto;
+    width: auto;
+    background: none;
+    border-radius: 0;
+  }
+
+  .sidebar a.active {
+    background: none;
+    color: #007bff;
+    transform: scale(1.05);
+  }
+}
+
+/* Animations */
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* @media (max-width: 314px)   {
+
+  .sidebar {
+    display: flex;
+    flex-direction: row;
+    height: 60px;
+    width: 100%;
+    bottom: 0;
+    top: auto;
+    left: 0;
+    justify-content: space-evenly;
+    animation: fadeSlideUp 0.6s ease;
+  }
+
+  .sidebar a {
+    flex-direction: column;
+    height: auto;
+    width: auto;
+    background: none;
+    border-radius: 0;
+  }
+
+  .sidebar a.active {
+    background: none;
+    color: #007bff;
+    transform: scale(1.05);
+  }
+}
+
+   */
+/* HIDE sidebar on desktop */
+@media (min-width: 769px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* SHOW sidebar only on mobile/tablet (responsive) */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    flex-direction: row;
+    height: 60px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background: #fff;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    justify-content: space-evenly;
+    align-items: center;
+    animation: fadeSlideUp 0.6s ease;
+    z-index: 1000;
+  }
+
+  .sidebar a {
+    flex-direction: column;
+    height: auto;
+    width: auto;
+    background: none;
+    border-radius: 0;
+    font-size: 18px;
+  }
+
+  .sidebar a span {
+    font-size: 10px;
+    opacity: 1;
+    margin-top: 4px;
+    transform: none;
+  }
+
+  .sidebar a.active {
+    background: none;
+    color: #007bff;
+    transform: scale(1.05);
+  }
+
+  .sidebar a:hover {
+    color: #007bff;
+    transform: scale(1.05);
+  }
+}

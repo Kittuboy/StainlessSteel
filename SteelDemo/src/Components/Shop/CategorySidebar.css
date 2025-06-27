@@ -1,0 +1,155 @@
+/* 🔷 Global background */
+body {
+  background: #f4f6f9;
+}
+
+/* "More" Button Style */
+.more-btn {
+  background-color: #eaeaea;
+  font-weight: 600;
+}
+
+.more-btn:hover {
+  background-color: #ccc;
+}
+
+/* 🔷 Heading Style */
+.steel-heading {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #222;
+  margin: 50px 20px 30px;
+  animation: fadeInUp 0.6s ease;
+  line-height: 1.4;
+}
+
+.steel-heading .highlight {
+  color: #3b5bff;
+}
+
+/* 🔷 Tabs Container */
+.product-tabs-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px 0;
+}
+
+/* 🔷 Tabs Styling */
+.product-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔘 Button Style */
+.tab-btn {
+  background: transparent;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 16px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.tab-btn:hover {
+  background: rgba(0, 123, 255, 0.1);
+}
+
+.tab-btn.active {
+  background: #3b5bff;
+  color: white;
+  font-weight: 700;
+}
+
+/* ✨ Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🧠 Tablet & Mobile ≤768px */
+@media (max-width: 768px) {
+  .product-tabs-container {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    z-index: 10;
+    animation: slideDown 0.4s ease-in-out;
+  }
+
+  .product-tabs {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .product-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tab-btn {
+    font-size: 14px;
+    padding: 10px 16px;
+    border-radius: 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
+/* 📱 Extra Small Mobile ≤400px */
+@media (max-width: 400px) {
+  .steel-heading {
+    font-size: 22px;
+    margin: 30px 10px 20px;
+  }
+
+  .tab-btn {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .product-tabs {
+    padding: 10px;
+    gap: 8px;
+  }
+}
+
+/* 🎞️ Animation */
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

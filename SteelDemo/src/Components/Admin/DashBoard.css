@@ -1,0 +1,87 @@
+/* Layout */
+.admin-container {
+  padding: 40px 20px;
+  padding-left: 80px; /* 80px margin for desktop */
+  background-color: #f2f4f8;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.admin-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Cards Grid */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Single Card */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+  animation: fadeSlideUp 0.6s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 14px;
+  color: #666;
+}
+
+.card-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  margin-top: 5px;
+}
+
+.card-right {
+  font-size: 28px;
+  color: #007bff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Left Padding (Mobile) */
+@media (max-width: 768px) {
+  .admin-container {
+    padding-left: 20px;
+  }
+
+  .card-right {
+    font-size: 24px;
+  }
+
+  .card-value {
+    font-size: 18px;
+  }
+}

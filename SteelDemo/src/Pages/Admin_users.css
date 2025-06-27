@@ -1,0 +1,132 @@
+.register-admin-container {
+  padding: 20px;
+  padding-bottom: 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9fafc;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+  .register-admin-container {
+    margin-left: 80px; /* Left space in desktop mode */
+  }
+}
+
+.register-admin-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  /* grid-template-columns: repeat(3,1fr); */
+  gap: 24px;
+  justify-content: center;
+  align-items: stretch; /* Ensure all cards align */
+}
+
+.user-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 6px solid #3498db;
+  /* max-width: 600px; */
+  width: 90%;
+  margin: 0 auto;
+  height: 100%;         /* 🟢 Ensure full height of grid cell */
+  box-sizing: border-box;
+}
+
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.user-card p {
+  font-size: 15px;
+  margin: 6px 0;
+  color: #34495e;
+  line-height: 1.5;
+}
+
+.user-card p strong {
+  color: #000;
+}
+
+.user-card button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.user-card button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.user-card button:active {
+  transform: scale(0.98);
+}
+
+.user-card button:nth-of-type(1) {
+  background-color: #3498db;
+  color: white;
+}
+
+.user-card button[style*="red"] {
+  background-color: #e74c3c !important;
+  color: white;
+}
+
+/* Mobile responsive tweaks */
+@media (max-width: 400px) {
+  .user-card {
+    padding: 16px;
+  }
+
+  .register-admin-container h2 {
+    font-size: 22px;
+  }
+
+  .user-card button {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .user-list{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+.user-card-content {
+  flex-grow: 1;
+}
+@media (max-width:314px) {
+    .user-list{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .user-card{
+        width: 200px;
+    }
+    
+}

@@ -1,0 +1,105 @@
+.product-grid-wrapper {
+  padding: 24px;
+  background: #f5f7fa;
+}
+
+.purchase-heading {
+  font-size: 60px;
+  color: #0a0a0a;
+  font-weight: 600;
+  margin-bottom: 24px;
+  text-align: center;
+  padding-left: 6px;
+}
+
+.product-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* 🔥 Clean, balanced card */
+.product-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  padding: 3px;
+  transition: transform 0.3s ease;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* 🖼️ Image: slightly bigger, full width */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin: 6px 0;
+}
+
+.product-card p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a73e8;
+  margin-bottom: 20px;
+}
+
+/* ✨ Hover bounce */
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+/* 320px below */
+@media (max-width: 320px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    
+  }
+.product-card img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+}
+
+
+
+/* 400px and below – 2 items per row */
+@media (max-width: 400px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    
+    
+  }
+.product-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+}
+
+/* 📱 Responsive columns */
+@media (min-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr); /* Tablet: 6 */
+    margin-bottom: 0%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr); /* Desktop: 8 */
+  }
+}

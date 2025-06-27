@@ -1,0 +1,75 @@
+.policy-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+  animation: fadeSlide 0.6s ease-in;
+}
+
+.policy-page h1 {
+  font-size: 2rem;
+  color: #003366;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.policy-page section {
+  margin-top: 25px;
+}
+
+.policy-page h2 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.policy-page ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.policy-page p {
+  line-height: 1.6;
+}
+
+.credits {
+  margin-top: 40px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  font-weight: bold;
+  color: #555;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  } to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .policy-page {
+    padding: 20px;
+    margin: 20px;
+    margin-bottom: 100px;
+  }
+}
+
+@media (max-width: 400px) {
+  .policy-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .policy-page h2 {
+    font-size: 1.1rem;
+  }
+}

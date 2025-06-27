@@ -1,0 +1,145 @@
+/* SearchPage.css */
+
+.search-page-container {
+  padding: 20px 5%;
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  box-sizing: border-box;
+  animation: pageFade 0.6s ease-in;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  border: 2px solid #007bff;
+  border-radius: 12px;
+  padding: 12px 18px;
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  animation: inputSlide 0.7s ease;
+}
+
+.search-input-wrapper input {
+  flex: 1;
+  border: none;
+  font-size: 18px;
+  outline: none;
+  background: transparent;
+  color: #333;
+}
+
+.search-icon {
+  color: #007bff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.search-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  animation: gridFade 0.8s ease;
+}
+
+.no-results {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+}
+
+/* Keyframes */
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes inputSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gridFade {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Media Queries */
+
+@media (max-width: 768px) {
+  .search-page-container{
+    margin-bottom: 80px;
+  }
+  .search-input-wrapper {
+    padding: 10px 14px;
+    border-radius: 10px;
+  }
+
+  .search-icon {
+    font-size: 20px;
+  }
+
+  .search-input-wrapper input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-results {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .search-input-wrapper {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .search-results {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 400px) {
+  .search-results {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .search-input-wrapper input {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 320px) {
+  .search-results {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+
+  .search-input-wrapper {
+    padding: 8px 10px;
+  }
+
+  .search-icon {
+    font-size: 18px;
+  }
+}

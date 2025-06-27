@@ -1,0 +1,169 @@
+/* 🌐 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+/* 🔝 Sticky Top Navbar */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  background: #f4f6f9;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid #e1e1e1;
+  box-sizing: border-box;
+}
+
+/* 🔷 Logo */
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e1e1e;
+  letter-spacing: -0.5px;
+}
+
+.logo span {
+  color: #007bff;
+  font-weight: 700;
+}
+
+/* 🔗 Links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links a {
+  color: #1e1e1e;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #007bff;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* 🛒 Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 20px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icon:hover {
+  color: #007bff;
+  transform: scale(1.1);
+}
+
+/* 🛍️ Cart Bubble */
+.cart-icon-wrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+  z-index: 10;
+}
+
+/* ✅ Responsive Styling */
+
+@media (max-width: 768px) {
+  .top-navbar {
+    flex-direction: row; /* ✅ Keep row layout */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 60px;
+  }
+
+  .nav-links {
+    display: none; /* Keep nav links hidden or use mobile menu later */
+  }
+
+  .logo h1 {
+    font-size: 22px;
+    margin-left: 20px;
+  }
+
+  .nav-icons {
+    gap: 16px;
+  }
+}
+
+
+/* Small Phones */
+@media (max-width: 400px) {
+  .top-navbar {
+    padding: 10px 20px;
+   
+  }
+
+  .logo h1 {
+    font-size: 22px;
+    margin-left: 20px;
+  }
+
+  .nav-icons {
+    gap: 14px;
+  }
+
+  .icon {
+    font-size: 18px;
+  }
+
+  .cart-count {
+    font-size: 10px;
+    padding: 1px 5px;
+    top: -4px;
+    right: -6px;
+  }
+}

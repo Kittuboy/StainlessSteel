@@ -1,0 +1,71 @@
+.our-community-card {
+    width: 95%;
+    max-width: 900px;
+    margin: 10px auto;
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: "Poppins", sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+.our-community-card:hover {
+  transform: scale(1.02);
+}
+
+.our-community-card h2 {
+  font-size: 28px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.our-community-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.our-community-card .btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.our-community-card .btn:hover {
+  background-color: #0056b3;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .our-community-card {
+    margin: 30px 20px;
+    padding: 25px;
+    text-align: center;
+  }
+
+  .our-community-card h2 {
+    font-size: 24px;
+  }
+
+  .our-community-card p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .our-community-card h2 {
+    font-size: 20px;
+  }
+
+  .our-community-card .btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}

@@ -1,0 +1,111 @@
+.admin-circle-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 999;
+  transition: all 0.4s ease-in-out;
+}
+
+.circle-toggle {
+  background: #007bff;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  animation: popIn 0.4s ease-in-out;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.circle-toggle:hover {
+  transform: scale(1.1);
+}
+
+.admin-nav-links {
+  background: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  padding: 10px 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 170px;
+  animation: slideUp 0.4s ease-in-out;
+  position: absolute;
+  bottom: 60px;
+  right: 0;
+}
+
+.admin-nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.admin-nav-links a:hover {
+  background-color: #f2f2f2;
+  color: #007bff;
+  transform: translateX(3px);
+}
+
+/* ✅ Link span animation */
+.admin-nav-links a span {
+  transition: opacity 0.3s ease;
+}
+
+/* 🔁 Mobile Responsive */
+@media (max-width: 768px) {
+  .admin-circle-container {
+    bottom: 120px; /* 👈 As you requested */
+    right: 15px;
+  }
+
+  .admin-nav-links {
+    width: 60px;
+    padding: 6px;
+    align-items: center;
+  }
+
+  .admin-nav-links a span {
+    display: none;
+  }
+
+  .admin-nav-links a {
+    justify-content: center;
+  }
+}
+
+/* ✅ Animations */
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

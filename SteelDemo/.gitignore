@@ -1,33 +1,44 @@
-# Logs
+# 🔧 Logs
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# 🗂️ Dependency folders
+node_modules/
+bk/node_modules/
+fr/node_modules/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# 🛠️ Build output
+dist/
+dist-ssr/
+*.local
+fr/build/
+
+# 🧪 Test output
+coverage/
+
+# 🧠 Env files (secrets)
+.env
+bk/.env
+fr/.env
+
+# 💻 OS-specific files
 .DS_Store
+Thumbs.db
+
+# 👨‍💻 Editor-specific folders
+.vscode/
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
 
-# env
-.env
-
-# React build output
-fr/build/
-
-# Frontend environment file
-fr/.env
+# ⚙️ Optional lock files (if using only one)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml

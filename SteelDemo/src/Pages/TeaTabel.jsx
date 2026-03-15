@@ -6,7 +6,7 @@ import { Helmet } from "react-helmet";
 const TeaTabel = () => {
     const [products, setProducts] = useState([]);
     const authToken = localStorage.getItem("authToken");
-    const type = "Tea-Table";
+    const type = "Tea-Tabel";
 
     useEffect(() => {
         const fetchChairs = async () => {

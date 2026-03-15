@@ -1,20 +1,6 @@
-# Node modules & logs
-node_modules/
-logs
-*.log
-
-# Env files
+# env
 .env
 
-# OS junk
-.DS_Store
+# nodemodules
 
-# Editor folders
-.vscode/
-.idea/
-
-# React build output
-fr/build/
-
-# Frontend environment file
-fr/.env
+node_modules

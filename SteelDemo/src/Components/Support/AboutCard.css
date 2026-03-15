@@ -70,6 +70,7 @@
 @media (max-width: 768px) {
     .about-card {
         padding: 24px 20px;
+        margin-bottom: 90px;
     }
 
     .about-header {
